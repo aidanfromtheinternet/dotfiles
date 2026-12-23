@@ -1,0 +1,32 @@
+# See https://yazi-rs.github.io/docs/configuration/yazi
+
+[mgr]
+linemode      = "size"
+show_hidden   = true
+show_symlink  = true
+sort_by       = "natural"
+sort_translit = true
+
+[open]
+rules = [
+	{ mime = "text/*", use = "edit" },
+	{ mime = "video/*", use = "play" },
+	{ url = "*.html", use = [ "open", "edit" ] },
+]
+
+[opener]
+edit = [
+	{ run = "$EDITOR %s", block = true, desc = "EDITOR" },
+]
+open = [
+	{ run = "xdg-open %s1", desc = "xdg-open" },
+]
+
+[preview]
+cache_dir     = "$XDG_CACHE_HOME/yazi" # Saves a small amount of memory at the expense of having to deal with the cache.
+# image_filter  = "catmull-rom" # Very slow but very pretty
+image_filter  = "nearesr" # Recommended filter
+image_quality = 80 # 50-90
+
+[tasks]
+bizarre_retry = 3
