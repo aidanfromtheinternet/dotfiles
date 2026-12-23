@@ -1,5 +1,24 @@
 # My personal Arch Linux dotfiles
 They should be pretty easy to use, or at least that's the goal.
+# Programs
+[Hyprland](https://github.com/hyprwm/Hyprland)
+- [Hyprcursor](https://github.com/hyprwm/hyprcursor)
+- [Hypridle](https://github.com/hyprwm/hypridle)
+- [Hyprlauncher](https://github.com/hyprwm/hyprlauncher)
+- [Hyprlock](https://github.com/hyprwm/hyprlock)
+- [Hyprpaper](https://github.com/hyprwm/hyprpaper)
+- [Hyprpicker](https://github.com/hyprwm/hyprpicker)
+- [Hyprscreenshot](https://github.com/hyprwm/hyprscreenshot)
+- [Hyprshutdown](https://github.com/hyprwm/hyprshutdown)
+- [Hyprsunset](https://github.com/hyprwm/hyprsunset)
+- [xdg-dessktop-portal-hyprland](https://github.com/hyprwm/xdg-desktop-portal-hyprland)
+
+[Bat](https://github.com/sharkdp/bat)  
+[Ironbar](https://github.com/JakeStanger/ironbar)  
+[Kitty](https://github.com/kovidgoyal/kitty)  
+[Micro](https://github.com/micro-editor/micro)  
+[Playerctl](https://github.com/altdesktop/playerctl)  
+[Yazi](https://github.com/sxyazi/yazi)
 # Contributions
 anything really
 # [License](LICENSE-MPL-2.0)
