@@ -54,10 +54,19 @@ hl.window_rule({
     border_size  = 0,
 })
 
--- Layers ------------------------------------------------------------------------
+-- Layers
 hl.layer_rule({
     name  = "blur-kitty-quick-access",
     match = { namespace = "kitty-quick-access" },
     blur  = true,
     xray  = false,
 })
+
+hl.on("layer.opened", function(layer)
+    if layer.namespace == "kitty-quick-access" then
+        hl.dispatch(hl.dsp.cursor.move({
+            x = math.floor(layer.x + layer.w / 2),
+            y = math.floor(layer.y + layer.h / 2),
+        }))
+    end
+end)
