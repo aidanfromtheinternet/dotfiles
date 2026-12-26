@@ -15,10 +15,9 @@ local S = {
     terminal       = "kitty",
     quick_terminal = "kitten quick-access-terminal",
     file_manager   = "dolphin",
-    launcher       = "hyprlauncher",
+    launcher       = "hyprlauncher -t",
 
     -- Window management
-    auto_fit    = true,
     resize_step = 0.125,
 
     browsers = { "firefox", "firefox-developer-edition", "librewolf", "zen", "chromium", "google-chrome",

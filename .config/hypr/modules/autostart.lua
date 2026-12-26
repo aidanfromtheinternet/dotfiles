@@ -6,12 +6,13 @@ end
 hl.on("hyprland.start", function()
     -- System services
     hl.exec_cmd("systemctl --user start hyprpolkitagent")
-    hl.exec_cmd("command -v hyprpm >/dev/null && hyprpm reload -n")
+    hl.exec_cmd("hyprpm reload -n")
 
     -- Desktop
     start("ironbar")
     start("hyprpaper")
     start("hypridle")
+    start("hyprlauncher", "-d")
     start("hyprsunset")
     start("swayosd-server")
 
