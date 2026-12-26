@@ -14,7 +14,7 @@ They should be pretty easy to use, or at least that's the goal.
 - [xdg-dessktop-portal-hyprland](https://github.com/hyprwm/xdg-desktop-portal-hyprland)
 
 [Bat](https://github.com/sharkdp/bat)  
-[Broghtnessctl](https://github.com/Hummer12007/brightnessctl)  
+[Brightnessctl](https://github.com/Hummer12007/brightnessctl)  
 [Ironbar](https://github.com/JakeStanger/ironbar)  
 [Kitty](https://github.com/kovidgoyal/kitty)  
 [Micro](https://github.com/micro-editor/micro)  
