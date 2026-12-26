@@ -9,19 +9,20 @@ local S = {
     color_splash   = "0x55ffffff",
 
     -- Modifier key
-    mod = "SUPER",
+    mod = "SUPER", -- eg. the 'Windows' key
 
     -- Programs
-    terminal       = "kitty",
-    quick_terminal = "kitten quick-access-terminal",
+    terminal       = "kitty",                        -- See kitty(1)
+    quick_terminal = "kitten quick-access-terminal", --
     file_manager   = "dolphin",
-    launcher       = "hyprlauncher -t",
+    launcher       = "hyprlauncher --toggle",
 
     -- Window management
-    resize_step = 0.125,
+    resize_step = 0.125, -- From 0 to 1
 
-    browsers = { "firefox", "firefox-developer-edition", "librewolf", "zen", "chromium", "google-chrome",
-                 "brave-browser", "vivaldi-stable" },
+    -- Match classes of browsers
+    browsers = { "firefox", "firefox-developer-edition", "librewolf", "zen", "chromium", "google-chrome", "brave-browser", "vivaldi-stable" },
+    -- Match classes of games
     games    = "^(steam_app.*|gamescope|cs2)$",
 }
 

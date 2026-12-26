@@ -12,8 +12,8 @@ require("modules.optimizations") -- gaming and rendering performance
 
 hl.config({
     ecosystem = {
-        no_donation_nag = false,
-        no_update_news  = false,
+        no_donation_nag = false, -- Disable the popup that shows up twice a year encouraging to donate
+        no_update_news  = false, -- Disable the popup that shows up when you update Hyprland to a new version
     },
     misc = {
         enable_anr_dialog = false, -- Whether to enable the ANR (app not responding) dialog when your apps hang

@@ -6,20 +6,20 @@ end
 hl.on("hyprland.start", function()
     -- System services
     hl.exec_cmd("systemctl --user start hyprpolkitagent")
-    hl.exec_cmd("hyprpm reload -n")
+    start("hyprpm", "reload -n")
 
     -- Desktop
     start("ironbar")
     start("hyprpaper")
     start("hypridle")
-    start("hyprlauncher", "-d")
+    start("hyprlauncher", "--daemon") -- Call 'hyprlauncher --toggle' later
     start("hyprsunset")
     start("swayosd-server")
 
     -- Tray
     start("nm-applet")
     start("blueman-applet")
-    start("udiskie", "-aNt")
+    start("udiskie", "--automount --no-notify --tray") -- See udiskie(8)
 
     -- Clipboard history
     start("wl-paste", "--type text --watch cliphist store")
