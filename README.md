@@ -11,7 +11,7 @@ They should be pretty easy to use, or at least that's the goal.
 - [Hyprscreenshot](https://github.com/hyprwm/hyprscreenshot)
 - [Hyprshutdown](https://github.com/hyprwm/hyprshutdown)
 - [Hyprsunset](https://github.com/hyprwm/hyprsunset)
-- [xdg-dessktop-portal-hyprland](https://github.com/hyprwm/xdg-desktop-portal-hyprland)
+- [xdg-desktop-portal-hyprland](https://github.com/hyprwm/xdg-desktop-portal-hyprland)
 
 [Bat](https://github.com/sharkdp/bat)  
 [Brightnessctl](https://github.com/Hummer12007/brightnessctl)  
