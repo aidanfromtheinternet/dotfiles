@@ -149,8 +149,12 @@ run("XF86AudioLowerVolume", "wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%-",      he
 run("XF86AudioMute",        "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle",     held)
 run("XF86AudioMicMute",     "wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle",   held)
 
-run("XF86MonBrightnessUp",   "hyprctl hyprsunset gamma +10", { repeating = true })
-run("XF86MonBrightnessDown", "hyprctl hyprsunset gamma -10", { repeating = true })
+-- Using brightnessctl(1) for actual backlight dimming
+run("XF86MonBrightnessUp",   "brightnessctl set +10%", { repeating = true })
+run("XF86MonBrightnessDown", "brightnessctl set 10-%", { repeating = true })
+-- Using hyprsunset for perceived dimming via color filters
+-- run("XF86MonBrightnessUp",   "hyprctl hyprsunset gamma +10", { repeating = true })
+-- run("XF86MonBrightnessDown", "hyprctl hyprsunset gamma -10", { repeating = true })
 
 run("XF86AudioNext",  "playerctl next",       { locked = true })
 run("XF86AudioPause", "playerctl play-pause", { locked = true })
