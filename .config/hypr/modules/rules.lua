@@ -39,8 +39,9 @@ hl.window_rule({
 
 -- Game specific
 hl.window_rule({
-    name  = "games",
-    match = { class = S.games },
+    name    = "games",
+    match   = { class = S.games },
+    content = "game",
     workspace    = "special:games",
     fullscreen   = true,
     immediate    = true,
@@ -70,3 +71,9 @@ hl.on("layer.opened", function(layer)
         }))
     end
 end)
+
+hl.config({
+    layers = {
+        layers_hog_keyboard_focus = true,
+    },
+})

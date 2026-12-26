@@ -15,4 +15,7 @@ hl.config({
         no_donation_nag = false,
         no_update_news  = false,
     },
+    misc = {
+        enable_anr_dialog = false, -- Whether to enable the ANR (app not responding) dialog when your apps hang
+    },
 })

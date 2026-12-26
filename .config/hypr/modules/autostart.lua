@@ -24,4 +24,7 @@ hl.on("hyprland.start", function()
     -- Clipboard history
     start("wl-paste", "--type text --watch cliphist store")
     start("wl-paste", "--type image --watch cliphist store")
+    
+    -- Other
+    hl.exec_cmd("sleep 4 && hyprctl notify 2 4000 0 $(hyprctl splash)") -- Fun splash notification
 end)
