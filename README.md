@@ -15,6 +15,7 @@ They should be pretty easy to use, or at least that's the goal.
 
 [Bat](https://github.com/sharkdp/bat)  
 [Brightnessctl](https://github.com/Hummer12007/brightnessctl)  
+[gnome-keyring](https://gitlab.gnome.org/GNOME/gnome-keyring)  
 [Ironbar](https://github.com/JakeStanger/ironbar)  
 [Kitty](https://github.com/kovidgoyal/kitty)  
 [Micro](https://github.com/micro-editor/micro)  

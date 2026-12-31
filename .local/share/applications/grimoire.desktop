@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Grimoire
+Exec=/opt/Grimoire/grimoire --password-store=gnome-libsecret %U
+Terminal=false
+Type=Application
+Icon=grimoire
+StartupWMClass=Grimoire
+Comment=Grimoire - A mod manager for Deadlock (modified from aur/grimoire-bin 12/30/2026)
+MimeType=x-scheme-handler/grimoire;
+Categories=Game;
