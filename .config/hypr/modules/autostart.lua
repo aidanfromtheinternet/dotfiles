@@ -19,6 +19,7 @@ hl.on("hyprland.start", function()
     -- Tray
     start("nm-applet")
     start("blueman-applet")
+    hl.exec_cmd("command -v swayosd-libinput-backend >/dev/null && pkexec swayosd-libinput-backend")
     start("udiskie", "--automount --no-notify --tray") -- See udiskie(8)
 
     -- Clipboard history

@@ -1,4 +1,46 @@
 ```bash
+sudo pacman -S --needed \
+devtools \
+bat \
+blueman \
+breeze \
+breeze-cursors \
+brightnessctl \
+gnome-keyring \
+hyprland \
+hyprcursor \
+hypridle \
+hyprlauncher \
+hyprlock \
+hyprpaper \
+hyprpicker \
+hyprpolkitagent \
+hyprshutdown \
+hyprsunset \
+ironbar \
+kcolorscheme \
+kitty \
+micro \
+network-manager-applet \
+playerctl \
+pop-icon-theme \
+qt5-wayland \
+qt6-wayland \
+swaync \
+swayosd \
+ttf-firacode-nerd \
+udiskie \
+xdg-desktop-portal-hyprland \
+yazi
+```
+```bash
+paru -S --needed \
+hyprqt6engine \
+hyprscreenshot
+```
+
+
+```bash
 bash -c 'f=$(xplr /usr/share/applications) && [ -n "$f" ] && d="$HOME/.local${f#/usr}" && mkdir -p "${d%/*}" && { [ -e "$d" ] || cp "$f" "$d"; } && micro -colorscheme simple "$d"'
 ```
 Choose desktop entry from `/usr/share/applications` and edit a copy of it in `~/.local/share/applications`.  

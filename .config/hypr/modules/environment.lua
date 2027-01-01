@@ -13,7 +13,7 @@ local vars = {
     -- Toolkits and portals
     ELECTRON_OZONE_PLATFORM_HINT = "wayland", -- Scoped Electron apps prefer native Wayland
     QT_QPA_PLATFORM      = "wayland;xcb",     -- Scoped Qt apps prefer native Wayland
-    -- QT_QPA_PLATFORMTHEME = "qt6ct",
+    QT_QPA_PLATFORMTHEME = "hyprqt6engine",
     GDK_BACKEND          = "wayland",         -- Scoped GTK apps prefer native Wayland
     GTK_USE_PORTAL       = "1",               -- Scoped GTK apps prefer using xdg-desktop-portal, eg. for file pickers.
 
