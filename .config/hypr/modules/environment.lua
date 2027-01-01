@@ -1,7 +1,8 @@
-local S     = require("modules.settings")
-local home  = os.getenv("HOME")
-local hypr  = os.getenv("XDG_CONFIG_HOME") or (home .. "/.config") .. "/hypr"
-local cache = os.getenv("XDG_CACHE_HOME") or (home .. "/.cache")
+local cache  = os.getenv("XDG_CACHE_HOME") or (home .. "/.cache")
+local config = os.getenv("XDG_CONFIG_HOME") or (home .. "/.config")
+local home   = os.getenv("HOME")
+local hypr   = os.getenv("XDG_CONFIG_HOME") or (home .. "/.config") .. "/hypr"
+local S      = require("modules.settings")
 
 local vars = {
     -- Cursor
@@ -15,6 +16,7 @@ local vars = {
     QT_QPA_PLATFORM      = "wayland;xcb",     -- Scoped Qt apps prefer native Wayland
     QT_QPA_PLATFORMTHEME = "hyprqt6engine",
     GDK_BACKEND          = "wayland",         -- Scoped GTK apps prefer native Wayland
+    GTK2_RC_FILES        = config .. "/gtk-2.0/gtkrc"
     GTK_USE_PORTAL       = "1",               -- Scoped GTK apps prefer using xdg-desktop-portal, eg. for file pickers.
 
     -- Terminal tools

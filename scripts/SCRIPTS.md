@@ -20,15 +20,20 @@ hyprsunset \
 ironbar \
 kcolorscheme \
 kitty \
+materia-gtk-theme \
+materia-kde \
 micro \
 network-manager-applet \
 playerctl \
 pop-icon-theme \
+pop-sound-theme \
 qt5-wayland \
 qt6-wayland \
 swaync \
 swayosd \
 ttf-firacode-nerd \
+ttf-fira-sans \
+ttf-material-symbols-variable \
 udiskie \
 xdg-desktop-portal-hyprland \
 yazi
