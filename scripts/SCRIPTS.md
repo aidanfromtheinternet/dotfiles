@@ -1,4 +1,4 @@
-```bash
+```shell
 sudo pacman -S --needed \
 devtools \
 bat \
@@ -38,13 +38,14 @@ udiskie \
 xdg-desktop-portal-hyprland \
 yazi
 ```
-```bash
+```shell
 paru -S --needed \
 hyprqt6engine \
 hyprscreenshot
 ```
-
-
+```shell
+mkdir -p $HOME/{.cache/{aur,yazi},.config/{gtk-2.0,gtk-3.0,gtk-4.0,hypr/{modules,shaders},kitty},.local/{bin,share/applications}}
+```
 ```bash
 bash -c 'f=$(xplr /usr/share/applications) && [ -n "$f" ] && d="$HOME/.local${f#/usr}" && mkdir -p "${d%/*}" && { [ -e "$d" ] || cp "$f" "$d"; } && micro -colorscheme simple "$d"'
 ```
